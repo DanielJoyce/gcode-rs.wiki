@@ -1,0 +1,5 @@
+Welcome to the gcode-rs wiki!
+
+#### References
+
+[NIST Report on design of gcode processosor](http://ws680.nist.gov/publication/get_pdf.cfm?pub_id=823374)
